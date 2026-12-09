@@ -1,60 +1,731 @@
-版本更新日志 (Game Version: 12.1.7.70668 -> 12.1.7.70986)
+版本更新日志 (Game Version: 12.1.7.70986 -> 12.2.0.71330)
 ========================================
 
 【Achievement】
-  [新增] 6 条:
-    + Stories Shared -> 故事已分享
-    + Stories to Share -> 故事待分享
-    + The Inquisitor and the Scribe -> 审判官与铭文师
-    + The Slayer and the Scribe -> 杀戮者与铭文师
-    + The Tale Complete -> 故事落幕
-    + The Witch and the Scribe -> 魔巫与铭文师
-  [移除] 21 条:
-    - Confronting a Mythic Tale -> 直面史诗故事
-    - Mythic: The Complete Tale -> 史诗：完整篇章
-    - Mythic: The Comprehensive Final Confrontation -> 史诗：全职业最终对决
-    - Mythic: The Fairy Queen -> 史诗：妖精女王
-    - Mythic: The Final Confrontation -> 史诗：最终对决
-    - Mythic: The Final Confrontation's Conclusion -> 史诗：最终对决落幕
-    - Mythic: The Giant of Greenthistle Wood -> 史诗：绿蓟林巨人
-    - Mythic: The Hadal Tyrant -> 史诗：深渊暴君
-    - Mythic: The Herald from Beyond -> 史诗：彼岸传令官
-    - Mythic: The Inquisitor's Final Confrontation -> 史诗：审判官的最终对决
-    - Mythic: The Lord Marshal -> 史诗：大元帅
-    - Mythic: The Nightmare King -> 史诗：噩梦之王
-    - Mythic: The Slayer's Final Confrontation -> 史诗：杀戮者的最终对决
-    - Mythic: The Tale of Darkhaven -> 故事：暗湾镇（史诗）
-    - Mythic: The Tale of Greenthistle Wood -> 故事：绿蓟林（史诗）
-    - Mythic: The Tale of Greywake's Expedition -> 故事：格雷威克的远征（史诗）
-    - Mythic: The Tale of the Court of Night -> 故事：魅夜王庭（史诗）
-    - Mythic: The Vampire Bishop -> 史诗：血裔主教
-    - Mythic: The Witch of the Wilds -> 史诗：荒野魔巫
-    - Mythic: The Witch of the Woods -> 史诗：森林魔巫
-    - Mythic: The Witch's Final Confrontation -> 史诗：魔巫的最终对决
+  [新增] 241 条:
+    + Adventurer Prismcrests earned -> 获得冒险者棱彩纹章
+    + Adventurer of the Prism -> 棱彩冒险者
+    + Agonizing Challenge I -> 苦痛挑战 I
+    + Agonizing Challenge II -> 苦痛挑战 II
+    + Agonizing Challenge III -> 苦痛挑战 III
+    + Agonizing Challenge IV -> 苦痛挑战 IV
+    + Aquatic Battler of Pandaria -> 潘达利亚水栖宠物斗士
+    + Azhemoth (Heroic The Worldcore) -> 艾泽巨兽（英雄世界之核）
+    + Azhemoth (Mythic The Worldcore) -> 艾泽巨兽（史诗世界之核）
+    + Azhemoth (Normal The Worldcore) -> 艾泽巨兽（普通世界之核）
+    + Azhemoth (Raid Finder The Worldcore) -> 艾泽巨兽（随机世界之核）
+    + Battle Mender: Midnight Season 3 -> 战斗愈疗者：“至暗之夜”第3赛季
+    + Beast Battler of Pandaria -> 潘达利亚野兽宠物斗士
+    + Big Prey Hunter (Season 3) -> 王牌狩猎人（第3赛季）
+    + Bonds Forged -> 铸就羁绊
+    + Buddy System IX: Valeera -> 结伴同行 IX：瓦莉拉
+    + Buddy System X: Valeera -> 结伴同行 X：瓦莉拉
+    + Campaign: Val'sharah -> 战役：瓦尔莎拉
+    + Challenger I: Midnight Season 3 -> 挑战者 I：“至暗之夜”第3赛季
+    + Challenger II: Midnight Season 3 -> 挑战者 II：“至暗之夜”第3赛季
+    + Champion Prismcrests earned -> 获得勇士棱彩纹章
+    + Champion of the Prism -> 棱彩勇士
+    + Combatant I: Midnight Season 3 -> 争斗者 I：“至暗之夜”第3赛季
+    + Combatant II: Midnight Season 3 -> 争斗者 II：“至暗之夜”第3赛季
+    + Core Couture -> 核心高定
+    + Coreway Descent Discoveries -> 心核隧途下行道探索
+    + Coreway Descent Stories -> 心核隧途下行道故事
+    + Coreway Descent clears -> 完成心核隧途下行道
+    + Critter Battler of Pandaria -> 潘达利亚小动物宠物斗士
+    + Data Recovery -> 数据寻回
+    + Dragonkin Battler of Pandaria -> 潘达利亚龙类宠物斗士
+    + Duelist: Midnight Season 3 -> 决斗者：“至暗之夜”第3赛季
+    + Echo of Archaedas (Heroic The Worldcore) -> 阿扎达斯的回响（英雄世界之核）
+    + Echo of Archaedas (Mythic The Worldcore) -> 阿扎达斯的回响（史诗世界之核）
+    + Echo of Archaedas (Normal The Worldcore) -> 阿扎达斯的回响（普通世界之核）
+    + Echo of Archaedas (Raid Finder The Worldcore) -> 阿扎达斯的回响（随机世界之核）
+    + Eclipsed -> 蚀影笼罩
+    + Elders of Midnight -> 至暗之夜的长者
+    + Elemental Battler of Pandaria -> 潘达利亚元素宠物斗士
+    + Elite: Midnight Season 3 -> 精锐：“至暗之夜”第3赛季
+    + Explore the Mantle Vault -> 探索地幔穹顶
+    + Fabled Let Me Solo Him: Astalor's Anguish -> 传说前有单挑：阿斯塔洛的苦痛
+    + Family Battler of Pandaria -> 潘达利亚全谱系宠物斗士
+    + Flying Battler of Pandaria -> 潘达利亚飞行宠物斗士
+    + Forgewatcher Eccutus (Heroic The Worldcore) -> 熔炉守望者埃库图斯（英雄世界之核）
+    + Forgewatcher Eccutus (Mythic The Worldcore) -> 熔炉守望者埃库图斯（史诗世界之核）
+    + Forgewatcher Eccutus (Normal The Worldcore) -> 熔炉守望者埃库图斯（普通世界之核）
+    + Forgewatcher Eccutus (Raid Finder The Worldcore) -> 熔炉守望者埃库图斯（随机世界之核）
+    + Future Us Problem -> 留给未来的我们头疼
+    + Gemellus Prime (Heroic The Worldcore) -> 至尊吉美尔鲁斯（英雄世界之核）
+    + Gemellus Prime (Mythic The Worldcore) -> 至尊吉美尔鲁斯（史诗世界之核）
+    + Gemellus Prime (Normal The Worldcore) -> 至尊吉美尔鲁斯（普通世界之核）
+    + Gemellus Prime (Raid Finder The Worldcore) -> 至尊吉美尔鲁斯（随机世界之核）
+    + Gladiator: Midnight Season 3 -> 角斗士：“至暗之夜”第3赛季
+    + Glory of the Worldcore Raider -> 世界之核团队的荣耀
+    + Hall of Fame: Xal'atath -> 名人堂：萨拉塔斯
+    + Hero Prismcrests earned -> 获得英雄棱彩纹章
+    + Hero of the Alliance: Twilight -> 联盟英雄：暮光
+    + Hero of the Horde: Twilight -> 部落英雄：暮光
+    + Hero of the Prism -> 棱彩英雄
+    + Heroic: Noctinaxx -> 诺克提纳克斯（英雄难度）
+    + Heroic: Noctinaxx Guild Run -> 英雄：诺克提纳克斯（公会版）
+    + Heroic: The Worldcore -> 世界之核（英雄难度）
+    + Heroic: The Worldcore Guild Run -> 英雄：世界之核（公会版）
+    + Heroic: Thraegar's Stand -> 斯雷加坚守之地（英雄难度）
+    + Hidden Gems -> 暗藏珠玑
+    + High Priestess Azil kills (Mythic Stonecore) -> 击败高阶女祭司艾苏尔（史诗巨石之核）
+    + Humanoid Battler of Pandaria -> 潘达利亚人形宠物斗士
+    + I Ain't Afraid of No Ghost -> 我才不怕鬼呢
+    + I Got the Keystones -> 钥石有的是
+    + It's All Kindo'ver -> 金多赞，这下全完了
+    + Journey to the Center of Azeroth -> 艾泽拉斯地心游记
+    + Keth'rezar, Oblivion's Grasp (Heroic The Worldcore) -> 凯瑟雷扎尔，湮灭之握（英雄世界之核）
+    + Keth'rezar, Oblivion's Grasp (Mythic The Worldcore) -> 凯瑟雷扎尔，湮灭之握（史诗世界之核）
+    + Keth'rezar, Oblivion's Grasp (Normal The Worldcore) -> 凯瑟雷扎尔，湮灭之握（普通世界之核）
+    + Keth'rezar, Oblivion's Grasp (Raid Finder The Worldcore) -> 凯瑟雷扎尔，湮灭之握（随机世界之核）
+    + Keystone Hero: Iron Docks (Midnight Season 3) -> 钥石英雄：钢铁码头（“至暗之夜”第3赛季）
+    + Keystone Hero: Iron Docks (Shadowlands Season 4) -> 钥石英雄：钢铁码头（“暗影国度”第4赛季）
+    + Keystone Hero: Magisters' Terrace (Midnight Season 1) -> 钥石英雄：魔导师平台（“至暗之夜”第1赛季）
+    + Keystone Hero: Magisters' Terrace (Midnight Season 3) -> 钥石英雄：魔导师平台（“至暗之夜”第3赛季）
+    + Keystone Hero: Maisara Caverns (Midnight Season 1) -> 钥石英雄：迈萨拉洞窟（“至暗之夜”第1赛季）
+    + Keystone Hero: Maisara Caverns (Midnight Season 3) -> 钥石英雄：迈萨拉洞窟（“至暗之夜”第3赛季）
+    + Keystone Hero: Sanguine Depths (Midnight Season 3) -> 钥石英雄：赤红深渊（“至暗之夜”第3赛季）
+    + Keystone Hero: Sanguine Depths (Shadowlands) -> 钥石英雄：赤红深渊（暗影国度）
+    + Keystone Hero: The Stonecore (Midnight Season 3) -> 钥石英雄：巨石之核（“至暗之夜”第3赛季）
+    + Keystone Hero: The Underrot (Dragonflight Season 2) -> 钥石英雄：地渊孢林（“巨龙时代”第2赛季）
+    + Keystone Hero: The Underrot (Midnight Season 3) -> 钥石英雄：地渊孢林（“至暗之夜”第3赛季）
+    + Keystone Hero: Thraegar's Stand (Midnight Season 3) -> 钥石英雄：斯雷加坚守之地（“至暗之夜”第3赛季）
+    + Keystone Hero: Uldaman: Legacy of Tyr (Dragonflight) -> 钥石英雄：奥达曼：提尔的遗产（巨龙时代）
+    + Keystone Hero: Uldaman: Legacy of Tyr (Midnight Season 3) -> 钥石英雄：奥达曼：提尔的遗产（“至暗之夜”第3赛季）
+    + Last Call at the Arcantina -> 奥术秘社最后一杯
+    + Lavishly Decorated -> 奢华装饰
+    + Legend: Midnight Season 3 -> 传奇：“至暗之夜”第3赛季
+    + Let the Hate Flow Through You -> 任仇恨奔涌
+    + Liminal Spaces -> 阈限空间
+    + Looking for Group: Val'sharah -> 寻求组队：瓦尔莎拉
+    + Lorerunner of Val'sharah -> 瓦尔莎拉遍历者
+    + Magic Battler of Pandaria -> 潘达利亚魔法宠物斗士
+    + Malicious Compliance -> 恶意照办
+    + Mechanical Battler of Pandaria -> 潘达利亚机械宠物斗士
+    + Midnight Delves: Tier 10 (Season 3) -> 至暗之夜地下堡：难度10（第3赛季）
+    + Midnight Delves: Tier 11 (Season 3) -> 至暗之夜地下堡：难度11（第3赛季）
+    + Midnight Delves: Tier 4 (Season 3) -> 至暗之夜地下堡：难度4（第3赛季）
+    + Midnight Delves: Tier 5 (Season 3) -> 至暗之夜地下堡：难度5（第3赛季）
+    + Midnight Delves: Tier 6 (Season 3) -> 至暗之夜地下堡：难度6（第3赛季）
+    + Midnight Delves: Tier 7 (Season 3) -> 至暗之夜地下堡：难度7（第3赛季）
+    + Midnight Delves: Tier 8 (Season 3) -> 至暗之夜地下堡：难度8（第3赛季）
+    + Midnight Delves: Tier 9 (Season 3) -> 至暗之夜地下堡：难度9（第3赛季）
+    + Midnight Keystone Conqueror: Season 3 -> “至暗之夜”钥石征服者：第3赛季
+    + Midnight Keystone Explorer: Season 3 -> “至暗之夜”钥石探索者：第3赛季
+    + Midnight Keystone Hero: Season 3 -> “至暗之夜”钥石英雄：第3赛季
+    + Midnight Keystone Legend: Season 3 -> “至暗之夜”钥石传奇：第3赛季
+    + Midnight Keystone Master: Season 3 -> “至暗之夜”钥石大师：第3赛季
+    + Midnight Season 3: Resilient Keystone 12 -> “至暗之夜”第3赛季：坚韧钥石12
+    + Midnight Season 3: Resilient Keystone 13 -> “至暗之夜”第3赛季：坚韧钥石13
+    + Midnight Season 3: Resilient Keystone 14 -> “至暗之夜”第3赛季：坚韧钥石14
+    + Midnight Season 3: Resilient Keystone 15 -> “至暗之夜”第3赛季：坚韧钥石15
+    + Midnight Season 3: Resilient Keystone 16 -> “至暗之夜”第3赛季：坚韧钥石16
+    + Midnight Season 3: Resilient Keystone 17 -> “至暗之夜”第3赛季：坚韧钥石17
+    + Midnight Season 3: Resilient Keystone 18 -> “至暗之夜”第3赛季：坚韧钥石18
+    + Midnight Season 3: Resilient Keystone 19 -> “至暗之夜”第3赛季：坚韧钥石19
+    + Midnight Season 3: Resilient Keystone 20 -> “至暗之夜”第3赛季：坚韧钥石20
+    + Midnight Season 3: Resilient Keystone 21 -> “至暗之夜”第3赛季：坚韧钥石21
+    + Midnight Season 3: Resilient Keystone 22 -> “至暗之夜”第3赛季：坚韧钥石22
+    + Midnight Season 3: Resilient Keystone 23 -> “至暗之夜”第3赛季：坚韧钥石23
+    + Midnight Season 3: Resilient Keystone 24 -> “至暗之夜”第3赛季：坚韧钥石24
+    + Midnight Season 3: Resilient Keystone 25 -> “至暗之夜”第3赛季：坚韧钥石25
+    + Midnight Season 3: Resilient Keystone 26 -> “至暗之夜”第3赛季：坚韧钥石26
+    + Midnight Season 3: Resilient Keystone 27 -> “至暗之夜”第3赛季：坚韧钥石27
+    + Midnight Season 3: Resilient Keystone 28 -> “至暗之夜”第3赛季：坚韧钥石28
+    + Midnight Season 3: Resilient Keystone 29 -> “至暗之夜”第3赛季：坚韧钥石29
+    + Midnight Season 3: Resilient Keystone 30 -> “至暗之夜”第3赛季：坚韧钥石30
+    + Midnight: Journey's End (Season 3) -> 至暗之夜：旅程的终点（第3赛季）
+    + My Anguished Nemesis -> 我的苦痛宿敌
+    + Myth Prismcrests earned -> 获得神话棱彩纹章
+    + Myth of the Prism -> 棱彩神话
+    + Mythic: Azhemoth -> 艾泽巨兽（史诗难度）
+    + Mythic: Echo of Archaedas -> 阿扎达斯的回响（史诗难度）
+    + Mythic: Forgewatcher Eccutus -> 熔炉守望者埃库图斯（史诗难度）
+    + Mythic: Gemellus Prime -> 至尊吉美尔鲁斯（史诗难度）
+    + Mythic: Keth'rezar, Oblivion's Grasp -> 凯瑟雷扎尔，湮灭之握（史诗难度）
+    + Mythic: Noctinaxx -> 诺克提纳克斯（史诗难度）
+    + Mythic: Noctinaxx Guild Run -> 史诗：诺克提纳克斯（公会版）
+    + Mythic: The Oracle -> 神谕者（史诗难度）
+    + Mythic: The Worldcore -> 世界之核（史诗难度）
+    + Mythic: Thraegar's Stand -> 斯雷加坚守之地（史诗难度）
+    + Mythic: Vixilath -> 维希拉斯（史诗难度）
+    + Mythic: Xal'atath -> 萨拉塔斯（史诗难度）
+    + Mythic: Xal'atath Guild Run -> 史诗：萨拉塔斯（公会版）
+    + Noctinaxx (Heroic The Gearhold) -> 诺克提纳克斯（英雄难度 - 齿轮堡）
+    + Noctinaxx (Mythic The Gearhold) -> 诺克提纳克斯（史诗难度 - 齿轮堡）
+    + Noctinaxx (Normal The Gearhold) -> 诺克提纳克斯（普通难度 - 齿轮堡）
+    + Noctinaxx (World The Gearhold) -> 诺克提纳克斯（世界难度 - 齿轮堡）
+    + Noctinaxx Guild Run -> 诺克提纳克斯（公会版）
+    + One Must Imagine Porty Happy -> 应当想象波蒂是幸福的
+    + One for the Mantle -> 地幔架上添新猎
+    + Path of the Watcher -> 看护者之径
+    + Prey: Agony Mode I -> 狩猎：痛苦模式 I
+    + Prey: Agony Mode II -> 狩猎：痛苦模式 II
+    + Prey: Agony Mode III -> 狩猎：痛苦模式 III
+    + Preying for the End -> 猎至终焉
+    + Preying on the Strong -> 狩猎强者
+    + Radiant Core Champion -> 光耀之核勇士
+    + Radiant Screams: Bloodletting Required -> 光耀悲鸣：急需放血
+    + Radiant Screams: Contaminant Eradication -> 光耀悲鸣：根除污染
+    + Radiant Screams: Contaminant Quarantine -> 光耀悲鸣：隔离污染
+    + Radiant Screams: Debilitation Enduring -> 光耀悲鸣：持久衰弱
+    + Radiant Screams: Fresh Incision -> 光耀悲鸣：新开切口
+    + Radiant Screams: Halt the Outbreak -> 光耀悲鸣：遏制蔓延
+    + Radiant Screams: Its Name is Known -> 光耀悲鸣：其名已知
+    + Radiant Screams: Memories Awoken -> 光耀悲鸣：回忆苏醒
+    + Radiant Screams: Mithridatism -> 光耀悲鸣：服毒免疫
+    + Radiant Screams: Mitigate the Pain -> 光耀悲鸣：缓解痛苦
+    + Radiant Screams: Pain of Boils -> 光耀悲鸣：疖疮之痛
+    + Radiant Screams: Pain of Change -> 光耀悲鸣：变化之痛
+    + Radiant Screams: Pain of Clot -> 光耀悲鸣：凝块之痛
+    + Radiant Screams: Pain of Fatigue -> 光耀悲鸣：疲惫之痛
+    + Radiant Screams: Pain of Heights -> 光耀悲鸣：高空之痛
+    + Radiant Screams: Pain of Hunger -> 光耀悲鸣：饥渴之痛
+    + Radiant Screams: Pain of Plaque -> 光耀悲鸣：斑块之痛
+    + Radiant Screams: Pain of Self -> 光耀悲鸣：自我之痛
+    + Radiant Screams: Pain of Strain -> 光耀悲鸣：劳损之痛
+    + Radiant Screams: Pain of Weakness -> 光耀悲鸣：软弱之痛
+    + Radiant Screams: The All Purpose Medicine -> 光耀悲鸣：万能良药
+    + Radiant Screams: The First Cut -> 光耀悲鸣：初次下刀
+    + Radiant Screams: Thorough Examinations -> 光耀悲鸣：全面检查
+    + Radiant Screams: Underlying Condition -> 光耀悲鸣：潜在病症
+    + Radiant Screams: Wounds Excised -> 光耀悲鸣：创口切除
+    + Rival I: Midnight Season 3 -> 竞争者 I：“至暗之夜”第3赛季
+    + Rival II: Midnight Season 3 -> 竞争者 II：“至暗之夜”第3赛季
+    + Seat of the Architect -> 建筑师之座
+    + Skyriding Glyphs: Darkwell Terminus -> 驭空术魔符：黑暗之井终端
+    + Skyriding Glyphs: Devouring Ingress -> 驭空术魔符：贪噬侵临点
+    + Skyriding Glyphs: Fractalite Quarry -> 驭空术魔符：分形石采石场
+    + Skyriding Glyphs: Rumbleskar -> 驭空术魔符：轰鸣之痕
+    + Skyriding Glyphs: Shining Reach -> 驭空术魔符：流光之境
+    + Skyriding Glyphs: The Bleedout -> 驭空术魔符：逸流之地
+    + Skyriding Glyphs: The Infinite Deep -> 驭空术魔符：无尽深潭
+    + Skyriding Glyphs: The Mantle Vents -> 驭空术魔符：地幔喷口
+    + Sojourner of Val'sharah -> 旅居瓦尔莎拉
+    + Sojourner of the Mantle Vault -> 旅居地幔穹顶
+    + Stenvarg Kills (Heroic Thraegar's Stand) -> 击败斯滕瓦格（英雄斯雷加坚守之地）
+    + Stenvarg Kills (Mythic Thraegar's Stand) -> 击败斯滕瓦格（史诗斯雷加坚守之地）
+    + Stenvarg Kills (Normal Thraegar's Stand) -> 击败斯滕瓦格（普通斯雷加坚守之地）
+    + Strategist: Midnight Season 3 -> 战略专家：“至暗之夜”第3赛季
+    + The Fire Within -> 内蕴之火
+    + The Giant of Greenthistle Wood -> 绿蓟林巨人
+    + The Guns... They've Stopped -> 炮声……停了
+    + The Letting Chamber clears -> 完成沥尽厅室
+    + The Mantle Vault Glyph Hunter -> 地幔穹顶魔符猎手
+    + The Mantle Vault Safari -> 地幔穹顶猎人
+    + The Oracle (Heroic The Worldcore) -> 神谕者（英雄世界之核）
+    + The Oracle (Mythic The Worldcore) -> 神谕者（史诗世界之核）
+    + The Oracle (Normal The Worldcore) -> 神谕者（普通世界之核）
+    + The Oracle (Raid Finder The Worldcore) -> 神谕者（随机世界之核）
+    + The Worldcore Guild Run -> 世界之核（公会版）
+    + Thraegar's Breach -> 斯雷加裂口
+    + Tour Val'sharah -> 浪游瓦尔莎拉
+    + Tour of Duty: The Mantle Vault -> 使命之旅：地幔穹顶
+    + Treasures of the Mantle Vault -> 地幔穹顶的宝藏
+    + Twilight Combatant -> 暮光争斗者
+    + Twilight Gladiator's Goredrake -> 暮光角斗士的残虐幼龙
+    + Twilight Gladiator: Midnight Season 3 -> 暮光角斗士：“至暗之夜”第3赛季
+    + Twilight Legend: Midnight Season 3 -> 暮光传奇：“至暗之夜”第3赛季
+    + Twilight Marshal: Midnight Season 3 -> 暮光元帅：“至暗之夜”第3赛季
+    + Twilight Warlord: Midnight Season 3 -> 暮光督军：“至暗之夜”第3赛季
+    + Undead Battler of Pandaria -> 潘达利亚亡灵宠物斗士
+    + Val'sharah -> 瓦尔莎拉
+    + Vengeance Incarnate -> 复仇化身
+    + Venomous Champion: Midnight Season 2 -> 烈毒勇士：“至暗之夜”第2赛季
+    + Veteran Prismcrests earned -> 获得老兵棱彩纹章
+    + Veteran of the Prism -> 棱彩老兵
+    + Vixilath (Heroic The Worldcore) -> 维希拉斯（英雄世界之核）
+    + Vixilath (Mythic The Worldcore) -> 维希拉斯（史诗世界之核）
+    + Vixilath (Normal The Worldcore) -> 维希拉斯（普通世界之核）
+    + Vixilath (Raid Finder The Worldcore) -> 维希拉斯（随机世界之核）
+    + Worldly Attire -> 尘世华服
+    + Xal'atath (Heroic The Worldcore) -> 萨拉塔斯（英雄世界之核）
+    + Xal'atath (Mythic The Worldcore) -> 萨拉塔斯（史诗世界之核）
+    + Xal'atath (Normal The Worldcore) -> 萨拉塔斯（普通世界之核）
+    + Xal'atath (Raid Finder The Worldcore) -> 萨拉塔斯（随机世界之核）
+  [移除] 16 条:
+    - Campaign: Val'Sharah -> 战役：瓦尔莎拉
+    - Elusive Foes: Val'Sharah -> 匿踪之敌：瓦尔莎拉
+    - Explore Val'Sharah -> 探索瓦尔莎拉
+    - Hidden Treasures: Val'Sharah -> 隐秘宝藏：瓦尔莎拉
+    - I Ain't Afraid of no Ghost -> 我才不怕鬼呢
+    - Keystone Hero: Iron Docks -> 钥石英雄：钢铁码头
+    - Keystone Hero: Magisters' Terrace -> 钥石英雄：魔导师平台
+    - Keystone Hero: Maisara Caverns -> 钥石英雄：迈萨拉洞窟
+    - Keystone Hero: Sanguine Depths -> 钥石英雄：赤红深渊
+    - Keystone Hero: The Underrot -> 钥石英雄：地渊孢林
+    - Keystone Hero: Uldaman: Legacy of Tyr -> 钥石英雄：奥达曼：提尔的遗产
+    - Looking for Group: Val'Sharah -> 寻求组队：瓦尔莎拉
+    - Lorerunner of Val'Sharah -> 瓦尔莎拉遍历者
+    - Sojourner of Val'Sharah -> 旅居瓦尔莎拉
+    - Tour Val'Sharah -> 浪游瓦尔莎拉
+    - Val'Sharah -> 瓦尔莎拉
+
+【AreaTable】
+  [新增] 38 条:
+    + Auxiliary Chasm -> 外围裂谷
+    + Azerite Wastes -> 艾泽里特荒原
+    + Calibration Chamber -> 校准室
+    + Coreway Descent -> 心核隧途下行道
+    + Coreway Landing -> 心核隧途营地
+    + Danger Room -> 危境训练室
+    + Darkwell Terminus -> 黑暗之井终端
+    + Dawn's Vow -> 黎明之誓
+    + Earthwound Nest -> 大地之伤巢穴
+    + Eastern Conduits -> 东部导能柱
+    + Fractalite Quarry -> 分形石采石场
+    + Garelloch -> 加尔罗克
+    + Glass Tunnels -> 晶璃隧道
+    + Lost Facility -> 失落设施
+    + Lost Hollow -> 失落洞窟
+    + Orbiculite Caverns -> 球岩洞窟
+    + Path of the Watcher -> 看护者之径
+    + Precipice of the Worldsoul -> 世界之魂绝巅
+    + Provisioner Outpost -> 供给商前哨
+    + Ruins of Maragaz -> 玛拉加兹遗迹
+    + Rumbleskar -> 轰鸣之痕
+    + Seat of the Architect -> 建筑师之座
+    + Shining Reach -> 流光之境
+    + Solace Point -> 慰藉岗哨
+    + The Archaedas Gate -> 阿扎达斯之门
+    + The Bleedout -> 逸流之地
+    + The Dark Eclipse -> 黑暗之蚀
+    + The Gearhold -> 齿轮堡
+    + The Infinite Deep -> 无尽深潭
+    + The Letting Chamber -> 沥尽厅室
+    + The Mantle Vault -> 地幔穹顶
+    + The Old Stonewalk -> 古石道
+    + The Piston Field -> 活塞高地
+    + The Radiant Forge -> 光耀熔炉
+    + The Worldcore -> 世界之核
+    + Thraegar's Breach -> 斯雷加裂口
+    + Thraegar's Stand -> 斯雷加坚守之地
+    + Western Conduits -> 西部导能柱
 
 【CurrencyTypes】
+  [新增] 19 条:
+    + Adventurer Prismcrest -> 冒险者棱彩纹章
+    + Champion Prismcrest -> 勇士棱彩纹章
+    + Hero Prismcrest -> 英雄棱彩纹章
+    + Myth Prismcrest -> 神话棱彩纹章
+    + Ordered Manaflux -> 秩序法力涌流
+    + Personal Best Record -  Housing - Alliance - Advanced -> 个人最佳纪录 - 家宅系统 - 联盟 - 进阶
+    + Personal Best Record -  Housing - Alliance - Easy -> 个人最佳纪录 - 家宅系统 - 联盟 - 简单
+    + Personal Best Record -  Housing - Alliance - Reverse -> 个人最佳纪录 - 家宅系统 - 联盟 - 反向
+    + Personal Best Record -  Housing - Horde - Advanced -> 个人最佳纪录 - 家宅系统 - 部落 - 进阶
+    + Personal Best Record -  Housing - Horde - Easy -> 个人最佳纪录 - 家宅系统 - 部落 - 简单
+    + Personal Best Record -  Housing - Horde - Reverse -> 个人最佳纪录 - 家宅系统 - 部落 - 反向
+    + Preystalker's Journey -> 追猎者的旅程
+    + Renown - Prey Season 3 -> 名望 - 狩猎：第3赛季
+    + Renown - The Radiant Core -> 名望 - 光耀之核
+    + Screaming Memory -> 悲鸣记忆
+    + Spark of Shadows -> 暗影火花
+    + The Radiant Core -> 光耀之核
+    + Veteran Prismcrest -> 老兵棱彩纹章
+    + Wound Remnants -> 创伤残片
+  [更新] 1 条:
+    ~ Aqir Research Enclave: 亚基研究飞地 -> 亚基研究会
+
+【DataTagGroup】
   [新增] 1 条:
-    + Winter Veil Gift -> 冬幕节礼物
+    + Patch -> 补丁
+
+【DataTagInfo】
+  [新增] 1 条:
+    + Gold -> 金色
+
+【Faction】
+  [新增] 5 条:
+    + Preystalker's Journey -> 追猎者的旅程
+    + The Radiant Core -> 光耀之核
+    + The Radiant Core (Paragon) -> 光耀之核（典范）
+    + Twilight Combatant's Journey -> 暮光争斗者的旅程
+    + Twilight Combatant's Journey (Paragon) -> 暮光争斗者的旅程（典范）
+  [更新] 1 条:
+    ~ Aqir Research Enclave: 亚基研究飞地 -> 亚基研究会
 
 【HouseDecor】
-  [新增] 14 条:
-    + Anima-Infused Venthyr Lamppost -> 温西尔心能路灯
-    + Gilded Black Gift Box -> 金饰黑纸礼物盒
-    + Gilded Black Wrapped Gift -> 金饰黑纸包装礼物
-    + Gilded Red Wrapped Gift -> 金饰红纸包装礼物
-    + Large Red Winter Veil Gift -> 大型红色冬幕节礼物
-    + Large White Winter Veil Gift -> 大型白色冬幕节礼物
-    + Purple Gift Bow -> 紫色礼物蝴蝶结
-    + Red Gift Bow -> 红色礼物蝴蝶结
-    + Shifty Chest -> 诡诈宝箱
-    + Small Green Winter Veil Gift -> 小型绿色冬幕节礼物
-    + Small Green Wrapped Gift -> 小型绿纸包装礼物
-    + Small Red Winter Veil Gift -> 小型红色冬幕节礼物
-    + Stitched Winter Veil Stocking -> 冬幕节拼缝长袜
-    + Striped Winter Veil Stocking -> 冬幕节条纹长袜
-  [更新] 5 条:
-    ~ Beloved Ottuuuuuuk Plushie: 心爱的毛绒嗷嗷奥獭 -> 心爱的毛绒奥奥奥獭
-    ~ Ritual Embaari Arch: 仪式安波里拱门 -> 仪式安波里帐篷
-    ~ Runic Kyrian Reliquary: 符文格里恩圣匣 -> 符文格里恩宝箱
-    ~ Verdant Mire Scale-Leaf: 翠绿沼泽鳞叶 -> 翠绿泥沼秤叶
-    ~ Wandering Sentinel Tree: 游荡哨卫之树 -> 蜿蜒哨卫树
+  [新增] 205 条:
+    + Adorned Deepskar Banner -> 精饰深痕旗帜
+    + Alliance Ceremonial Standard -> 联盟仪式旗帜
+    + Ancient Titan Bench -> 远古泰坦长椅
+    + Antique Titan Floor Lamp -> 古旧泰坦地灯
+    + Antique Titan Wall Sconce -> 古旧泰坦墙壁烛台
+    + Arcane Oscillator -> 奥术振荡器
+    + Azerite Crystal Bloom -> 艾泽里特晶花
+    + Azerite Gem Disc -> 艾泽里特宝石圆盘
+    + Azsh'ari Barrel -> 艾萨亚雷储物桶
+    + Azsh'ari Brazier -> 艾萨亚雷立式火盆
+    + Azsh'ari Fountain -> 艾萨亚雷喷泉
+    + Azsh'ari Gazebo -> 艾萨亚雷凉亭
+    + Azsh'ari Lamp Post -> 艾萨亚雷灯柱
+    + Azsh'ari Scrying Bowl -> 艾萨亚雷占卜碗
+    + Azsh'ari Table -> 艾萨亚雷长桌
+    + Azsh'ari Weathervane -> 艾萨亚雷风向标
+    + Bound Preystalker's Tome -> 装订成册的追猎者宝典
+    + Brass Sin'dorei Compass -> 辛多雷黄铜罗盘
+    + Brewing in the West -> 西部酿酒手记
+    + Brown Primitive Banner -> 棕色原始旗帜
+    + Cherished Companion's Memorial -> 挚爱伙伴纪念碑
+    + Chipped Titan Orb -> 缺损泰坦宝珠
+    + Clay Deepskar Kiln -> 深痕黏土窑炉
+    + Counterspiral Metallic Stairs -> 反向螺旋金属楼梯
+    + Counterspiral Stone Stairs -> 反向螺旋石制楼梯
+    + Crowned Ren'dorei Tent -> 冠顶朗多雷帐篷
+    + Curved Karazhan Bookshelf -> 弧形卡拉赞书架
+    + Dalaran Sewer Grate -> 达拉然下水道格栅
+    + Dawnseeker's High Seat -> 寻晨者的王座
+    + Deepskar Blueflame Brazier -> 深痕蓝焰火盆
+    + Deepskar Blueflame Torch -> 深痕蓝焰火炬
+    + Deepskar Campfire Grill -> 深痕营火烤架
+    + Deepskar Enchanter's Shrine -> 深痕附魔师神龛
+    + Deepskar Ritual Shrine -> 深痕仪式神龛
+    + Deepskar Storage Cart -> 深痕储物车
+    + Distinguished Spellbook Stack -> 气派的法术书堆
+    + Drogbar Shellmonger's Stall -> 卓格巴尔售壳摊位
+    + Earthen Defense Artillery -> 土灵防御火炮
+    + Earthen Mineral Sconce -> 土灵矿石壁灯
+    + Earthen Platform -> 土灵平台
+    + Earthen Supply Barrels -> 土灵补给桶堆
+    + Earthen Supply Crates -> 土灵补给箱堆
+    + Electrified Rookery Crystal -> 驭雷栖巢带电水晶
+    + Empty Trough -> 空水槽
+    + Explorers' League Canteen -> 探险者协会水囊
+    + Explorers' League Coiled Rope -> 探险者协会盘绳
+    + Explorers' League Globe -> 探险者协会星球仪
+    + Explorers' League Inspection Lens -> 探险者协会放大镜
+    + Explorers' League Supply Crates -> 探险者协会补给箱堆
+    + Familiar Alien Starfish -> 似曾相识的异界海星
+    + Fifty Shades of Prey -> 《狩猎五十度》
+    + Flowing Silvermoon Drapes -> 流垂的银月城帷幔
+    + Folded Silvermoon Drapes -> 折叠的银月城帷幔
+    + Gathering Goblins Game Spread -> 《地精集会》散置卡牌
+    + Gift Bow -> 礼物蝴蝶结
+    + Gilded Heirloom Sunstrider Tongs -> 逐日者传世鎏金钳
+    + Grand Ancient Mana Font -> 宏伟的远古魔力之泉
+    + Grand Architect's Prize -> 建筑大师大奖杯
+    + Hanging Earthen Platform -> 悬挂式土灵平台
+    + Hanging Shirakess Light -> 希拉凯斯吊灯
+    + Historic Kirin Tor Banner -> 历史悠久的肯瑞托旗帜
+    + Horde Ceremonial Standard -> 部落仪式旗帜
+    + Imported Mana Chunk -> 进口法力碎块
+    + Imported Mana Cluster -> 进口法力晶簇
+    + Imported Mana Crystal -> 进口法力水晶
+    + Imported Mana Shard -> 进口法力碎片
+    + Large Metallic Floor Tile -> 大型金属地砖
+    + Large Metallic Wall Tile -> 大型金属墙板
+    + Large Stone Floor Tile -> 大型石制地砖
+    + Large Stone Wall Tile -> 大型石制墙板
+    + Large Triangular Metallic Tile -> 大型三角金属地砖
+    + Large Triangular Stone Tile -> 大型三角石制地砖
+    + Latched Primitive Ritual Effigy -> 附灵原始仪式雕像
+    + Leyblossom -> 魔花
+    + Leybriar Bush -> 魔棘灌木
+    + Leybriar Sapling -> 魔棘树苗
+    + Leyweaver's Scroll Pouch -> 织魔者的卷轴袋
+    + Lovely Candle -> 可爱的蜡烛
+    + Lovely Candle-Lit Bouquet -> 可爱的烛光花束
+    + Lovely Cologne Bottle -> 可爱的古龙水瓶
+    + Lovely Crate Lid -> 可爱的箱盖
+    + Lovely Decadent Perfume Bottle -> 可爱的奢华香水瓶
+    + Lovely Floral Arch -> 可爱的花卉拱门
+    + Lovely Floral Heart Wreath -> 可爱的心形花环
+    + Lovely Floral Picnic Umbrella -> 可爱的花卉野餐伞
+    + Lovely Floral Streamer -> 可爱的花卉飘带
+    + Lovely Floral Wall Banner -> 可爱的花卉壁旗
+    + Lovely Flower-Strewn Pergola -> 可爱的落英凉棚
+    + Lovely Glass Vase of Roses -> 可爱的玫瑰玻璃花瓶
+    + Lovely Heart-Shaped Bush -> 可爱的心形灌木
+    + Lovely Opened Crate -> 可爱的敞开箱子
+    + Lovely Opulent Chandelier -> 可爱的华美吊灯
+    + Lovely Opulent Chest -> 可爱的华美宝匣
+    + Lovely Opulent Fountain -> 可爱的华美喷泉
+    + Lovely Opulent Gazebo -> 可爱的华美露台
+    + Lovely Opulent Perfume Bottle -> 可爱的华美香水瓶
+    + Lovely Opulent Rug -> 可爱的华美地毯
+    + Lovely Opulent Vanity -> 可爱的华美梳妆台
+    + Lovely Perfume Bottle -> 可爱的香水瓶
+    + Lovely Perfume Collection -> 可爱的香水套装
+    + Lovely Perfume Jar -> 可爱的香水罐
+    + Lovely Picnic Basket -> 可爱的野餐篮
+    + Lovely Picnic Blanket -> 可爱的野餐毯
+    + Lovely Plush Bed -> 可爱的毛绒床
+    + Lovely Plush Pet Bed -> 可爱的毛绒宠物床
+    + Lovely Plush Side Chair -> 可爱的毛绒靠背椅
+    + Lovely Plush Stool -> 可爱的毛绒凳
+    + Lovely Sealed Crate -> 可爱的密封箱子
+    + Lovely Set of Floral Streamers -> 可爱的花卉飘带组
+    + Lovely Standing Floral Wreath -> 可爱的立式花环
+    + Lovely Vase of Roses -> 可爱的玫瑰花瓶
+    + Lovely Writing  Desk -> 可爱的写字桌
+    + Magemade Curved Display -> 魔造弧形展柜
+    + Magemade Display Case -> 魔造展柜
+    + Mantle Vault Geode Fragment -> 地幔穹顶晶簇碎片
+    + Massive Azerite Shard -> 巨型艾泽里特碎片
+    + Mixed Earthen Supply Cache -> 混装土灵补给箱堆
+    + Mortar of Pulverized Azerite -> 艾泽里特粉末研钵
+    + Mysterious Sin'dorei Candelabra -> 神秘的辛多雷大烛台
+    + Opened Silvermoon Crate -> 打开的银月城货箱
+    + Permanent Arcantina Portal -> 奥术秘社永久传送门
+    + Preystalker's Malice Bust -> 追猎者的怨毒半身像
+    + Preystalker's Malice Effigy -> 追猎者的怨毒雕像
+    + Preystalker's Seething Bust -> 追猎者的怒意半身像
+    + Preystalker's Seething Effigy -> 追猎者的怒意雕像
+    + Preystalker's Vengeance Bust -> 追猎者的复仇半身像
+    + Preystalker's Vengeance Effigy -> 追猎者的复仇雕像
+    + Primitive Fruit Bowl -> 原始果盘
+    + Primitive Horned Skull -> 原始带角头骨
+    + Purified Krokul Urn -> 净化的克罗库瓮
+    + Purified Mag'har Axe -> 净化的玛格汉斧
+    + Purified Mag'har Brazier -> 净化的玛格汉火盆
+    + Purified Mag'har Cask -> 净化的玛格汉桶
+    + Purified Mag'har Hammer -> 净化的玛格汉工锤
+    + Purified Mag'har Knife -> 净化的玛格汉小刀
+    + Purified Mag'har Vase -> 净化的玛格汉花瓶
+    + Purified Ogre Skull -> 净化的食人魔颅骨
+    + Purified Tauren Jar -> 净化的牛头人陶罐
+    + Purified Tortollan Bottle -> 净化的始祖龟瓶
+    + Readied Earthen Weapon Rack -> 土灵整备武器架
+    + Recovered Titan Orb -> 寻获的泰坦宝珠
+    + Regal Sin'dorei Monument -> 庄严的辛多雷纪念碑
+    + Respectable Spellbook Stack -> 像样的法术书堆
+    + Sacred Ruutani Birthing Pod -> 神圣的芦塔尼育生囊
+    + Sacred Witherbark Elemental Lantern -> 神圣的枯木元素灯笼
+    + Saddle Rack -> 鞍具架
+    + Scale of the Black Prince -> 黑王子之鳞
+    + Shattered Void Cluster -> 破碎虚空晶簇
+    + Shirakess Power Cell -> 希拉凯斯供能电池
+    + Shirakess Satchel -> 希拉凯斯挎包
+    + Short Rookery Crystal -> 低矮驭雷栖巢水晶
+    + Short Round Metallic Column -> 矮型金属圆柱
+    + Short Round Stone Column -> 矮型石制圆柱
+    + Short Square Metallic Column -> 矮型金属方柱
+    + Short Square Stone Column -> 矮型石制方柱
+    + Silver Hand Candelabra -> 白银之手大烛台
+    + Silver Hand Standard -> 白银之手旗帜
+    + Silvermoon Unity Chandelier -> 银月城团结吊灯
+    + Singularity Core -> 奇点核心
+    + Skettis Golden Feather Post -> 斯克提斯金羽柱
+    + Small Metallic Floor Tile -> 小型金属地砖
+    + Small Metallic Wall Tile -> 小型金属墙板
+    + Small Stone Floor Tile -> 小型石制地砖
+    + Small Stone Wall Tile -> 小型石制墙板
+    + Small Triangular Metallic Tile -> 小型三角金属地砖
+    + Small Triangular Stone Tile -> 小型三角石制地砖
+    + Smooth Azerite Crystal -> 光滑的艾泽里特结晶
+    + Spiral Metallic Stairs -> 螺旋金属楼梯
+    + Spiral Stone Stairs -> 螺旋石制楼梯
+    + Stack of Weathered Scrolls -> 一摞风化卷轴
+    + Statue of Queen Azshara -> 艾萨拉女王雕像
+    + Stormrook Feed Sack -> 雷鸫饲料袋
+    + Stormrook Feed Sacks -> 成堆的雷鸫饲料袋
+    + Stormrook Nest -> 雷鸫巢
+    + Stormrook Saddle -> 雷鸫鞍具
+    + Stormrook Statue -> 雷鸫雕像
+    + Stormstout's Recovered Notes -> 失而复得的风暴烈酒手记
+    + Straightened Karazhan Bookshelf -> 直式卡拉赞书架
+    + Sun-Sage's Library Lamp -> 太阳贤者的阅读灯
+    + Sun-Sage's Light Globe -> 太阳贤者的光球
+    + Suramar City Carriage -> 苏拉玛城马车
+    + Suramar Hanging Lantern -> 苏拉玛悬灯
+    + Tall Azerite Waterfall -> 高悬艾泽里特瀑布
+    + Tall Azsh'ari Chair -> 艾萨亚雷高款座椅
+    + Tall Rookery Crystal -> 高耸驭雷栖巢水晶
+    + Tall Round Metallic Column -> 高型金属圆柱
+    + Tall Round Stone Column -> 高型石制圆柱
+    + Tall Square Metallic Column -> 高型金属方柱
+    + Tall Square Stone Column -> 高型石制方柱
+    + Tattered Scarlet Crusade Banner -> 残破的血色十字军旗帜
+    + Tiny Metallic Tile -> 迷你金属墙板
+    + Tiny Stone Tile -> 迷你石制墙板
+    + Titan Energy Pylon -> 泰坦能量晶塔
+    + Titanic Power Generator -> 泰坦能量发生器
+    + Titanic Rack -> 泰坦工具架
+    + Titanic Thermal Vent -> 泰坦热能通风口
+    + Twin Leyblossom -> 双生魔花
+    + Water Trough -> 水槽
+    + Wide Azerite Waterfall -> 宽幅艾泽里特瀑布
+    + Wide Azsh'ari Chair -> 艾萨亚雷宽座椅
+    + Wide Deepskar Leather Awning -> 深痕宽幅皮革遮阳篷
+    + Wide Metallic Staircase -> 宽版金属楼梯
+    + Wide Stone Staircase -> 宽版石制楼梯
+    + Zanj'ir Barricade Post -> 赞齐尔路障立柱
+    + Zanj'ir Barricade Wall -> 赞齐尔路障墙
+  [更新] 6 条:
+    ~ Large Threedium Warrens Candle: 大号三芯兽穴蜡烛 -> 大号三芯荒径蜡烛
+    ~ Large Warrens Candle: 大号兽穴蜡烛 -> 大号荒径蜡烛
+    ~ Medium Warrens Candle: 中号兽穴蜡烛 -> 中号荒径蜡烛
+    ~ Small Warrens Candle: 小号兽穴蜡烛 -> 小号荒径蜡烛
+    ~ Warrens Candlecooker: 兽穴煮蜡者 -> 荒径煮蜡者
+    ~ Zul'Aman Creeping Pangoroot: 祖阿曼蔓生盘果根 -> 祖阿曼蔓生穿山甲根
+  [移除] 7 条:
+    - Explorer's League Canteen -> 探险者协会水囊
+    - Explorer's League Coiled Rope -> 探险者协会盘绳
+    - Explorer's League Globe -> 探险者协会星球仪
+    - Explorer's League Inspection Lens -> 探险者协会检视放大镜
+    - Explorer's League Supply Crates -> 探险者协会补给箱堆
+    - Naga's Scale Bag -> 纳迦的鳞片袋
+    - Red Gift Bow -> 红色礼物蝴蝶结
+
+【HouseLevelRewardInfo】
+  [新增] 4 条:
+    + Additional Treasures from Distant Lands -> 天涯处的更多宝藏
+    + Expanded Hearthlight Armillary -> 炉光浑天仪扩展
+    + The Last Architect will offer a second Arcanostorage Sphere quest each week. -> 最后的建筑师每周将额外提供一次奥术秘藏光球任务。
+    + Your Hearthlight Armillary can now display four additional moods: Eerie Green, Eclipsed, Autumn, and Deep Woods. -> 你的炉光浑天仪现可营造四种新氛围：诡异绿光、蚀影、秋季和幽深密林。
+
+【InitiativeTask】
+  [新增] 132 条:
+    + Arcantina Tales -> 奥术秘社的故事
+    + Avatar of Pain -> 痛苦化身
+    + Burn After Reading -> 阅后即焚
+    + Cheer Stormrider flight formations. -> 为驭雷者的飞行编队欢呼。
+    + Clear Boss Encounters in Isle of Dorn Dungeons. -> 完成多恩岛地下城中的首领战。
+    + Clear Boss Encounters in the Eternal Palace. -> 完成永恒王宫中的首领战。
+    + Clear Elites from the Cinderwold -> 消灭烬燧荒原的精英
+    + Collect & deposit debris during the Water Cleaner quest. -> 在清理水域任务中收集并投放残骸。
+    + Complete Quests: Isle of Dorn -> 完成任务：多恩岛
+    + Complete Quests: Nazjatar -> 完成任务：纳沙塔尔
+    + Complete Quests: Ohn'ahran Plains -> 完成任务：欧恩哈拉平原
+    + Complete a Delve in Isle of Dorn. -> 在多恩岛完成一个地下堡。
+    + Complete a Pet Battle World Quest in the Forbidden Reach. -> 在禁忌离岛完成一个宠物对战世界任务。
+    + Complete a Skyrider Race in Isle of Dorn. -> 在多恩岛完成一次驭空竞速。
+    + Complete a Special Assignment: Titanic Resurgence. -> 完成一次特别任务：泰坦再兴。
+    + Complete a play for the Isle of Dorn Theater Troupe. -> 在多恩岛的剧场巡演中完成一场演出。
+    + Complete quests in Isle of Dorn. -> 在多恩岛完成任务。
+    + Complete quests in Nazjatar. -> 在纳沙塔尔完成任务。
+    + Complete the Burn After Reading achievement by collecting all four Sealed Tomes from the Return to Karazhan dungeon on Mythic difficulty. -> 在史诗难度下收集重返卡拉赞地下城中全部四本密封的典籍，完成阅后即焚成就。
+    + Complete the Lorewalking: Jaina campaign -> 完成游学探奇：吉安娜战役
+    + Defeat Bosses: Isle of Dorn -> 击败首领：多恩岛
+    + Defeat Bosses: Nazjatar -> 击败首领：纳沙塔尔
+    + Defeat Bosses: Ohn'ahran Plains -> 击败首领：欧恩哈拉平原
+    + Defeat Kordac -> 击败考尔达克
+    + Defeat Kordac in Isle of Dorn. -> 在多恩岛击败考尔达克。
+    + Defeat Noctinaxx in The Gearhold in Heroic difficulty or higher. -> 在英雄难度或更高难度下，在齿轮堡击败诺克提纳克斯。
+    + Defeat Noctinaxx in The Gearhold in Mythic difficulty. -> 在史诗难度下，在齿轮堡击败诺克提纳克斯。
+    + Defeat Noctinaxx in The Gearhold in Normal difficulty or higher. -> 在普通难度或更高难度下，在齿轮堡击败诺克提纳克斯。
+    + Defeat Noctinaxx in The Gearhold in World difficulty or higher. -> 在世界难度或更高难度下，在齿轮堡击败诺克提纳克斯。
+    + Defeat Stenvarg the Inevitable  in the Thraegar's Stand -> 在斯雷加坚守之地击败命定者斯滕瓦格。
+    + Defeat Ulmath -> 击败奥玛斯
+    + Defeat Ulmath the Soulbinder in Nazjatar. -> 在纳沙塔尔击败缚魂者奥玛斯。
+    + Defeat Wekemara -> 击败维科玛拉
+    + Defeat Wekemara, Terror of the Depths, in Nazjatar. -> 在纳沙塔尔击败深渊的恐惧维科玛拉。
+    + Defeat Xal'atath -> 击败萨拉塔斯
+    + Defeat a Summons from the Depths -> 击败深渊召唤的敌人
+    + Defeat a Summons from the Depths in Nazjatar. -> 在纳沙塔尔击败深渊召唤的敌人。
+    + Defeat an Elite Commander -> 击败精英指挥官
+    + Defeat an Elite Commander in Nazjatar. -> 在纳沙塔尔击败一名精英指挥官。
+    + Defeat enemies in The Mantle Vault while Empowered by Azerite. -> 在受到艾泽里特强化时，击败地幔穹顶中的敌人。
+    + Defeat the Avatar of Pain in The Mantle Vault. -> 在地幔穹顶击败痛苦化身。
+    + Delving Dorn -> 多恩探险
+    + Dive from a water column into a nearby dive pod. -> 从水柱上跳入附近的一个潜水舱。
+    + Earn Kirin Tor reputation -> 获得肯瑞托声望
+    + Earn a bronze medal or better on a neighborhood swim course. -> 在一场住宅区游泳比赛中获得铜牌或更好成绩。
+    + Earn a gold medal on a neighborhood skyrider race. -> 在一场住宅区驭空竞速中获得金牌。
+    + Earn a gold medal on a neighborhood swim course. -> 在一场住宅区游泳比赛中获得金牌。
+    + Earn a silver medal or better on a neighborhood skyrider race. -> 在一场住宅区驭空竞速中获得银牌或更好成绩。
+    + Earn a silver medal or better on a neighborhood swim course. -> 在一场住宅区游泳比赛中获得银牌或更好成绩。
+    + Earn honorable kills in Isle of Dorn. -> 在多恩岛获得荣誉消灭。
+    + Earn honorable kills in Nazjatar. -> 在纳沙塔尔获得荣誉消灭。
+    + Eye for Style -> 慧眼识宅
+    + Find Lost Child's Toys near the Artifact Hunt Location. -> 在文物寻宝地点附近寻找孩子遗失的玩具。
+    + Fish up Drowned Mana for Conjurer Margoss in Dalaran on the Broken Isles. -> 在破碎群岛，为达拉然的咒法师马戈斯钓上浸水的魔力。
+    + Gather Herbs, Ores, Skins, or Fish in Isle of Dorn. -> 在多恩岛采集草药、矿石、皮革或鱼类。
+    + Gather Herbs, Ores, Skins, or Fish in Nazjatar. -> 在纳沙塔尔采集草药、矿石、皮革或鱼类。
+    + Gather Herbs, Ores, Skins, or Fish in The Mantle Vault. -> 在地幔穹顶采集草药、矿石、皮革或鱼类。
+    + Gather Herbs, Ores, Skins, or Fish in the Broken Isles. -> 在破碎群岛采集草药、矿石、皮革或鱼类。
+    + Gather Resources: Isle of Dorn -> 采集资源：多恩岛
+    + Gather Resources: Nazjatar -> 采集资源：纳沙塔尔
+    + Gather Resources: Ohn'ahran Plains -> 采集资源：欧恩哈拉平原
+    + Gather Resources: The Mantle Vault -> 采集资源：地幔穹顶
+    + Geological Documentation -> 地质记录
+    + Harvest Lumber in Isle of Dorn. -> 在多恩岛收集木料。
+    + Harvest Lumber in the Broken Isles. -> 在破碎群岛收集木料。
+    + Harvest Lumber: Isle of Dorn -> 采集木料：多恩岛
+    + Harvest Lumber: Ohn'ahran Plains -> 采集木料：欧恩哈拉平原
+    + Help capture a tower in the Battle for Nazjatar. -> 在纳沙塔尔之战中协助夺取一座塔楼。
+    + History Lesson: Archmage Jaina Proudmoore -> 历史课程：大法师吉安娜·普罗德摩尔
+    + Hit fireworks balloons with Stormrook lightning volleys. -> 用雷鸫的闪电齐射击中烟火气球。
+    + Home Connoisseur -> 住宅鉴赏家
+    + Home: Artifact Hunter -> 安居乐业：文物猎手
+    + Home: Book Catcher -> 安居乐业：捉书客
+    + Home: Cheer Stormriders -> 安居乐业：为驭雷者欢呼
+    + Home: Clean up on Isle One -> 安居乐业：清扫一号岛屿
+    + Home: Crystal Chronicled -> 安居乐业：水晶记事
+    + Home: Get Bronze or Better on Swim Course -> 安居乐业：在游泳比赛中夺铜（或更佳）
+    + Home: Get Gold on Skyrider Race -> 安居乐业：在驭空竞速中夺金
+    + Home: Get Gold on Swim Course -> 安居乐业：在游泳比赛中夺金
+    + Home: Get Silver or Better on Skyrider Race -> 安居乐业：在驭空竞速中夺银（或更佳）
+    + Home: Get Silver or Better on Swim Course -> 安居乐业：在游泳比赛中夺银（或更佳）
+    + Home: Harvest Mosswool -> 安居乐业：采收苔绒
+    + Home: Ignite Fireworks -> 安居乐业：燃放烟火
+    + Home: Launch Balloons -> 安居乐业：放飞气球
+    + Home: Leyriding -> 安居乐业：驭网术
+    + Home: Passionate Photogrammetry -> 安居乐业：醉心摄影测量
+    + Home: Punt Flopping Fish -> 安居乐业：踢飞扑腾的鱼
+    + Home: Recharge Rooks -> 安居乐业：为雷鸫充能
+    + Home: Return Lost Tadpoles -> 安居乐业：送回迷失的蝌蚪
+    + Home: Sea Debris -> 安居乐业：海中残骸
+    + Home: Take a Dive -> 安居乐业：跳水
+    + Home: Tell Toddy a Story -> 安居乐业：给托蒂讲故事
+    + Home: Water Mosswools -> 安居乐业：为苔绒羱浇水
+    + Honorable Kills: Isle of Dorn -> 荣誉消灭：多恩岛
+    + Honorable Kills: Nazjatar -> 荣誉消灭：纳沙塔尔
+    + Honorable Kills: Ohn'ahran Plains -> 荣誉消灭：欧恩哈拉平原
+    + In your neighborhood, track and catch escaped magical tomes. -> 在你的住宅区中，追踪并抓住逃逸的魔法典籍。
+    + Isle of Dorn Skyrider Race -> 多恩岛驭空竞速
+    + Kill Hostile Forces -> 消灭敌方部队
+    + Kill elites in the Cinderwold of Isle of Dorn. -> 在多恩岛的烬燧荒原消灭精英。
+    + Kill hostile forces in Nazjatar. -> 在纳沙塔尔消灭敌方部队。
+    + Launch fireworks balloons. -> 放飞烟火气球。
+    + Level up or earn knowledge points while wearing a Kirin Tor tabard -> 身穿肯瑞托战袍时提升等级或获得知识点数
+    + List your house on Showcase. -> 将你的住宅提交展示。
+    + Loot any recipe. -> 拾取任意配方。
+    + Loot treasure chests around The Mantle Vault. -> 在地幔穹顶开启宝箱。
+    + Mana Fishing -> 魔力垂钓
+    + Participate in the Battle for Nazjatar -> 参加纳沙塔尔之战
+    + Practical Wisdom -> 实践出真知
+    + Punt Flopping Fish back into the water. -> 把扑腾的鱼踢回水里。
+    + Radiant Screams -> 光耀悲鸣
+    + Radiant Wounds: Greater -> 光耀之伤：大型
+    + Recharge Tired Stormrooks. -> 为疲倦的雷鸫充能。
+    + Return Lost Tadpoles to the tadpole daycare in the town center. -> 将迷失的蝌蚪送回城镇中心的蝌蚪看护处。
+    + Seal Greater Radiant Wounds around The Mantle Vault. -> 在地幔穹顶各处封合大型光耀之伤。
+    + Seal Radiant Screams around The Mantle Vault. -> 在地幔穹顶各处平息光耀悲鸣。
+    + Shear Charged Mosswools. -> 给带电的苔绒羱剪毛。
+    + Show Off -> 大秀一场
+    + Special Assignment: Titanic Resurgence -> 特别任务：泰坦再兴
+    + Sponsored Study -> 研习资助
+    + Strength of the Goddess -> 女神之力
+    + Tell Toddy a story about your exploits in the Worldcore. -> 给托蒂讲一段你在世界之核中的冒险经历。
+    + Theater Troupe -> 剧场巡演
+    + Tire out an overkafanated flier by riding it in the neighborhood. -> 在住宅区骑上一只咔啡过量的飞行生物，一直骑到它筋疲力尽为止。
+    + Treasure Hunter: The Mantle Vault -> 财宝猎人：地幔穹顶
+    + Visit Khadgar in the Arcantina -> 前往奥术秘社拜访卡德加
+    + Visit Khadgar in the Kirin Tor's little pocket of hospitality. -> 去肯瑞托那处好客的小天地拜访卡德加。
+    + Visit houses via Showcase. -> 通过住宅展示功能参观住宅。
+    + Vote on a house listed on a Showcase. -> 为展出的住宅投票。
+    + Water Depleted Mosswools. -> 给耗尽能量的苔绒羱浇水。
+    + While originally a gathering place for the Kirin Tor, the doors of the Arcantina have opened to all kinds. Complete a quest offered by one of its patrons. -> 奥术秘社原本是肯瑞托的聚会之所，如今已向各方来客敞开大门。完成其中一位客人提供的任务。
+    + World Quests: Kirin Tor -> 世界任务：肯瑞托
+  [移除] 5 条:
+    - Complete Quests -> 完成任务
+    - Complete a Pet Battle World Quest in the in the Forbidden Reach. -> 在禁忌离岛完成一个宠物对战世界任务。
+    - Defeat Bosses -> 击败首领
+    - Honorable Kills -> 荣誉消灭
+    - Tire out an overkafanted flier by riding it in the neighborhood. -> 在住宅区中骑乘一只咔啡摄入过多的飞行生物并使其疲惫。
+
+【NeighborhoodInitiative】
+  [新增] 9 条:
+    + A newly-formed detachment of the Stormriders is putting on an air show to inspire neighborhood residents with the beauty and majesty of the stormrooks. -> 一支新组建的驭雷者分队正在上演飞行表演，展现雷鸫的灵动与威仪，以此振奋住宅区居民的精神。
+    + Community Pool -> 社区泳池
+    + Everyone should know how to swim in case of emergencies. And who better to teach the people of the neighborhood than the denizens of Nazjatar! -> 人人都该学会游泳，以备不时之需。说到教住宅区居民游泳，还有谁比纳沙塔尔的住民更合适呢！
+    + Relic Replication -> 文物复制
+    + Riders of the Storm -> 驾驭雷暴
+    + Study Abroad -> 他乡论学
+    + The Expedition have come to the neighborhood to teach the locals about Archaeology. They'd like your help in bringing them documentation of what's in the Mantle Vault because it's too dangerous for them to go themselves. -> 探险队来到了住宅区，向居民传授考古学知识。由于地幔穹顶过于凶险，他们无法亲自前往，只能拜托你带回那里的考察记录。
+    + The Kirin Tor--the order of arcane intellectuals that once held a high seat of political power--is now scattered. Without a centralized location, they seek new opportunities to come together and share their research. -> 肯瑞托由一群奥术学者组成，曾在政坛举足轻重，如今成员却已散落各地。失去了共同的据点，他们正寻找新的机会重聚，交流各自的研究成果。
+    + The niffen are in the neighborhood to help out with some pollination issues. Together you can make the neighborhood's flora flourish. -> 为帮忙解决部分授粉问题，鼹鼠人来到了这片住宅区。与他们携手合作，可以让住宅区的植物群蓬勃生长。
+  [移除] 1 条:
+    - The niffen are in the neighborhood to help out with some pollination issues. Together you can make the neighborhoods flora flourish. -> 为帮忙解决部分授粉问题，鼹鼠人来到了这片住宅区。与他们携手合作，可以让住宅区的植物群蓬勃生长。
